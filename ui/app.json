@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Kite Rider",
+    "slug": "kite-rider",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Kite Rider uses your location only while a delivery is active so the hub can see your progress.",
+        "NSCameraUsageDescription": "Kite Rider needs the camera for proof-of-delivery photos.",
+        "NSPhotoLibraryUsageDescription": "Kite Rider needs photo access to attach proof of delivery."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Kite Rider to use your location while a delivery is active."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Kite Rider to attach proof-of-delivery photos.",
+          "cameraPermission": "Allow Kite Rider to take proof-of-delivery photos."
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "kite-rider",
+  "private": true,
+  "scripts": {
+    "start:dev": "npm --prefix backend run start:dev",
+    "seed": "npm --prefix backend run seed",
+    "start": "npm --prefix ui run start",
+    "web": "npm --prefix ui run web"
+  }
+}

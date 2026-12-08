@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+build/
+.expo/
+web-build/
+*.tsbuildinfo
+
+# Local proof-of-delivery uploads (demo storage)
+backend/uploads/
+
+# Environment and secrets — never commit
+.env
+.env.local
+.env.*.local
+backend/.env
+ui/.env
+
+# Logs and OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE / tooling
+.idea/
+.vscode/
+*.swp
+.turbo/
+coverage/
